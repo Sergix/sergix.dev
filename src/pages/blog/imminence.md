@@ -22,7 +22,7 @@ Its imminence envelops me whole
 A continuous chasm spans infinitesimal departures  
 Guarding the living and the dead  
 A mausoleum enclosing a life that must have been worth living  
-Its epitaph a mere em-dash encompassing the immpossibility of its infinite continuity  
+Its epitaph a mere em-dash encompassing the impossibility of its infinite continuity  
 Few symbols in a construct of language could convey the worth of it all held so closely  
 
 I think it's impossible, it must be  
