@@ -30,7 +30,7 @@ I think it's impossible, it must be
 Only God knows its meaning  
 For He planned it so  
 That in this brief life of silver  
-I may find tresure of Gold  
+I may find treasure of Gold  
 
 <hr>
 
